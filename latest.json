@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.7.4",
-  "downloadUrl": "https://github.com/SamsonHabesha/samson-physician-releases/releases/download/V20/v1.7.4.20.apk",
-  "releaseNotes": "Added a new \"Add Note\" button that will help physicians take notes while they are in round, and save it to the device and the google Docs last column.\nFixed the theme glitch that was changing theme of the app by itself.\nFixed the design of the footer to prevent the footer labels line get wrapped to the second line."
+  "versionCode": 21,
+  "versionName": "1.7.5",
+  "downloadUrl": "https://github.com/SamsonHabesha/samson-physician-releases/releases/download/V21/v1.7.5.21.apk",
+  "releaseNotes": "Added full screen display.\nFixed the multiple orders in one date getting shown only once, from now on all orders in one date are displayed.\n Updated order headers"
 }
