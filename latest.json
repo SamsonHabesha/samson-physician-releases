@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.7.5",
-  "downloadUrl": "https://github.com/SamsonHabesha/samson-physician-releases/releases/download/V21/app-release.apk",
+  "versionCode": 22,
+  "versionName": "1.7.6",
+  "downloadUrl": "https://github.com/SamsonHabesha/samson-physician-releases/releases/download/V22/app-release.apk",
   "releaseNotes": "Added full screen display.\nFixed the multiple orders in one date getting shown only once, from now on all orders in one date are displayed.\n Updated order headers"
 }
